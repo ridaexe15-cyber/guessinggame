@@ -1,9 +1,7 @@
 # Guessing Game
 
-This project is a Bash guessing game.
+This is a Bash guessing game project.
 
-## Project Information
+Date and time: Fri Dec 11 14:48:33 +00 2026
 
-- Project: Guessing Game
-- Date and time: Generated automatically using Makefile.
-- Number of lines: Generated automatically using Makefile.
+Number of lines: 29
